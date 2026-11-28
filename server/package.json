@@ -8,7 +8,8 @@
     "dev": "tsx watch src/index.ts",
     "db:migrate": "prisma migrate dev",
     "db:generate": "prisma generate",
-    "db:test": "tsx src/scripts/prisma-test.ts"
+    "db:test": "tsx src/scripts/prisma-test.ts",
+    "postinstall": "prisma generate"
   },
   "keywords": [],
   "author": "",
