@@ -101,7 +101,7 @@ Persistence test: I created a table with one row, ran `docker compose down` (whi
 | 2 | PostgreSQL runs in Docker, is reachable by the server, and keeps data after `down` / `up` | Pass |
 | 3 | Migration applied; Prisma writes and reads a sample record | Pass (`RESULT: PASS`) |
 | 4 | Notifier installed and a notification shown | Not done, see Known issues |
-| 5 | Project can be set up from a clean copy using only this README | TODO: run the steps above in a fresh folder and update this row |
+| 5 | Project can be set up from a clean copy using only this README | Pass (tested in a fresh clone) |
 
 ## Agent review example
 
