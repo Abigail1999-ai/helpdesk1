@@ -4,7 +4,7 @@ Phase 1 of a support ticket management system: a React client, an Express server
 
 ## Students
 
-* Your Name Here
+* Abigail Jacob Here
 
 ## Requirements
 
