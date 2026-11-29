@@ -118,4 +118,3 @@ Not completed. The assignment asks to connect the Notifier (Agent Notifications)
 * **Notifier is not installed** (see above).
 * **Only Phase 1 is built.** Login, tickets, AI features, email and the dashboard are for later phases.
 * **Database passwords are for local development only.** `compose.yaml` and `server/.env.example` use `postgres` / `postgres`.
-* **Clean-copy check (row 5) still needs to be run.**
